@@ -18,6 +18,21 @@ Software engineer at **Microsoft**, based in Beijing.
 
 ---
 
+## 🏅 Badges & Certifications
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/34c07e2a-a14a-4b64-baa8-9b0a5c4d21c0/public_url">
+  <img src="https://images.credly.com/images/8fde2d66-40cc-4b9f-902f-7db8334b87e2/linkedin_thumb_blob" alt="Microsoft Global Hackathon 2026" width="220">
+</a>
+
+**Microsoft Global Hackathon 2026**<br>
+Issued by The Microsoft Garage
+
+</div>
+
+---
+
 ## 🛠️ Skills & Technologies
 
 <div align="center">
