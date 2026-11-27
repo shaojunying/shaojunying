@@ -85,7 +85,6 @@ I contribute bug fixes to open-source AI agent projects: coding agents, agent me
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(search): match every term of a prompt query, not the exact string](https://github.com/thedotmack/claude-mem/pull/6513) |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(sdk): stop classifying prose that mentions a session limit as quota](https://github.com/thedotmack/claude-mem/pull/6511) |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | [fix(chat_channel): keep a message that arrives while its session is retired](https://github.com/zhayujie/CowAgent/pull/4094) |
-| [microsoft/voice-agent](https://github.com/microsoft/voice-agent) | [Add turn detection example](https://github.com/microsoft/voice-agent/pull/121) |
 
 **In review** — [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code), [getzep/graphiti](https://github.com/getzep/graphiti), [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai), [harbor-framework/harbor](https://github.com/harbor-framework/harbor), [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench), [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy), [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python), and more.
 
