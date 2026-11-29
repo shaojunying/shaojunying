@@ -71,27 +71,6 @@ Issued by The Microsoft Garage
 
 ---
 
-## 🤝 Open Source Contributions
-
-I contribute bug fixes to open-source AI agent projects: coding agents, agent memory, sandboxes, and agent evaluation.
-
-**Merged**
-
-| Project | Pull request |
-|---|---|
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | [fix(core): expand `~\` in session move destinations on Windows](https://github.com/anomalyco/opencode/pull/66269) |
-| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [fix(mem0): do not write back an interrupted reply](https://github.com/agentscope-ai/agentscope/pull/4307) |
-| [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | [fix(execd): pass Windows shell commands to cmd.exe unchanged](https://github.com/opensandbox-group/OpenSandbox/pull/3144) |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(search): match every term of a prompt query, not the exact string](https://github.com/thedotmack/claude-mem/pull/6513) |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [fix(sdk): stop classifying prose that mentions a session limit as quota](https://github.com/thedotmack/claude-mem/pull/6511) |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | [fix(chat_channel): keep a message that arrives while its session is retired](https://github.com/zhayujie/CowAgent/pull/4094) |
-
-**In review** — [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code), [getzep/graphiti](https://github.com/getzep/graphiti), [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai), [harbor-framework/harbor](https://github.com/harbor-framework/harbor), [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench), [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy), [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python), and more.
-
-[See all my pull requests →](https://github.com/search?q=is%3Apr+author%3Ashaojunying+-user%3Ashaojunying&type=pullrequests)
-
----
-
 <div align="center">
 
 Thanks for visiting my profile! Happy Coding 🚀
